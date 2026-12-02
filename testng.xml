@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QA Ecommerce Automation" verbose="1">
+    <listeners>
+        <listener class-name="com.qa.ecommerce.utils.TestListener"/>
+    </listeners>
+    <test name="Flujo de ventas automationexercise" preserve-order="true">
+        <classes>
+            <class name="com.qa.ecommerce.tests.UserRegistrationTest"/>
+            <class name="com.qa.ecommerce.tests.LoginTest"/>
+            <class name="com.qa.ecommerce.tests.NegativeLoginTest"/>
+            <class name="com.qa.ecommerce.tests.CartTest"/>
+            <class name="com.qa.ecommerce.tests.CheckoutTest"/>
+            <class name="com.qa.ecommerce.tests.FullFlowTest"/>
+        </classes>
+    </test>
+</suite>
